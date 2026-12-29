@@ -9,7 +9,7 @@ jobs:
           docker run --rm -v "$PWD:/w" -w /w ubuntu:18.04 bash -ec '
             apt-get update
             apt-get install -y build-essential libncurses5-dev zlib1g-dev gawk gettext libssl-dev python file wget curl ca-certificates unzip xz-utils bzip2
-            unzip -q WR841N-v56.zip
+            unzip -q WR841N-v58.zip
             cd wr841n
             bash build.sh v11
             cp *.bin *.tar.gz /w/
