@@ -13,9 +13,10 @@ jobs:
             cd wr841n
             bash build.sh v11
             cp *.bin *.tar.gz /w/
-- uses: actions/upload-artifact@v4
-  with:
-    name: WR841N-v11
-        path: |
-      WR841N-v11-sysupgrade.bin
-      WR841N-hotspot-module.tar.gz
+          '
+      - uses: actions/upload-artifact@v4
+        with:
+          name: WR841N-v11
+          path: |
+            WR841N-v11-sysupgrade.bin
+            WR841N-hotspot-module.tar.gz
