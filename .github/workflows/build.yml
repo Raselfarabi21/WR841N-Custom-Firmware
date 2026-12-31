@@ -9,14 +9,14 @@ jobs:
           docker run --rm -v "$PWD:/w" -w /w ubuntu:18.04 bash -ec '
             apt-get update
             apt-get install -y build-essential libncurses5-dev zlib1g-dev gawk gettext libssl-dev python file wget curl ca-certificates unzip xz-utils bzip2
-            unzip -q WR841N-v65.zip
+            unzip -q WR841N-v70.zip
             cd wr841n
             bash build.sh v11
             cp *.bin *.tar.gz /w/
           '
-      - uses: actions/upload-artifact@v4
-        with:
-          name: firmware
-          path: |
-            *.bin
-            *hotspot-module.tar.gz
+- uses: actions/upload-artifact@v4
+  with:
+    name: WR841N-v11
+        path: |
+      WR841N-v11-sysupgrade.bin
+      WR841N-hotspot-module.tar.gz
